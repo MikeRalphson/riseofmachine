@@ -48,6 +48,7 @@ Website | Description
 [Jasper](https://www.jasper.ai/?ref=riseofmachine) | Create on-brand content.
 [Lek](https://lek.ai/?ref=riseofmachine) | Toolkit for generating content.
 [Ocoya](https://www.ocoya.com/?ref=riseofmachine) | Create & post social media content.
+[Sofia](https://www.sofia-post.com/en) | Draft social captions from photos and schedule posts in WhatsApp.
 [ParagraphAI](https://paragraphai.com/?ref=riseofmachine) | Writing assistant.
 [Pepper Content](https://www.peppercontent.io/peppertype-ai/?ref=riseofmachine) | Ideate, create, distribute & measure content.
 [Rytr](https://rytr.me/?ref=riseofmachine) | Writing assistant.
